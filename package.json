@@ -1,0 +1,5 @@
+{
+  "name": "wagip",
+  "version": "0.1.0",
+  "description": "wagip: compact hash utility for b64url check (typescript)"
+}
